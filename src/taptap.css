@@ -1,0 +1,68 @@
+/* TapTap Play 小游戏运行时适配（仅在 data-platform="tap" 时生效，不影响浏览器与小红书构建）。
+ * 背景铺满整个 iframe，交互内容避开宿主顶栏 / 右侧栏 / 底栏的安全区。 */
+html[data-platform="tap"] {
+  --safe-t: 0px;
+  --safe-b: 0px;
+  --safe-r: 0px;
+  --safe-l: 0px;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+html[data-platform="tap"] input,
+html[data-platform="tap"] textarea,
+html[data-platform="tap"] [contenteditable="true"],
+html[data-platform="tap"] [contenteditable=""] {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+html[data-platform="tap"] img {
+  -webkit-user-drag: none;
+}
+html[data-platform="tap"] body {
+  overscroll-behavior-y: contain;
+}
+/* 安全区：只给内容留边，body 背景仍铺满整屏 */
+html[data-platform="tap"] .app-layout {
+  padding-top: var(--safe-t);
+  padding-right: var(--safe-r);
+  padding-bottom: var(--safe-b);
+  padding-left: var(--safe-l);
+}
+html[data-platform="tap"] .archive-rail {
+  top: var(--safe-t);
+  height: calc(100vh - var(--safe-t));
+}
+html[data-platform="tap"] .mobile-playbar {
+  bottom: var(--safe-b);
+}
+/* 演示时的白色触点 */
+.tap-dot {
+  position: fixed;
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    opacity 0.18s,
+    transform 0.12s,
+    left 0.22s ease,
+    top 0.22s ease;
+  z-index: 9999;
+}
+.tap-dot.on {
+  opacity: 0.92;
+}
+.tap-dot.press {
+  transform: scale(0.78);
+}
+/* 演示态：不显示“浏览器预览”类脚注也可保留布局稳定 */
+html[data-platform="tap"].demo-mode .mobile-playbar {
+  pointer-events: none;
+}

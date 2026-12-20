@@ -1,0 +1,5 @@
+{
+ "schema_version": 1,
+ "note": "真人试玩数据。尚未执行，runs 为空；不要用 LLM 代理数据填充这里。",
+ "runs": []
+}

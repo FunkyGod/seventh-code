@@ -1,0 +1,764 @@
+{
+  "schema_version": 1,
+  "levels": [
+    {
+      "id": 1,
+      "title": "入职测试",
+      "digits": [
+        1,
+        2,
+        3
+      ],
+      "length": 2,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "第一位是 1。",
+          "op": "eq",
+          "args": [
+            0,
+            1
+          ],
+          "id": "A"
+        },
+        {
+          "text": "第二位是 2。",
+          "op": "eq",
+          "args": [
+            1,
+            2
+          ],
+          "id": "B"
+        },
+        {
+          "text": "全部数字之和为 4。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              1
+            ],
+            4
+          ],
+          "id": "C"
+        },
+        {
+          "text": "密码中包含 3。",
+          "op": "contains",
+          "args": [
+            3
+          ],
+          "id": "D"
+        }
+      ],
+      "answer": "13",
+      "false_clue": "B"
+    },
+    {
+      "id": 2,
+      "title": "失效门禁",
+      "digits": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "length": 3,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "密码中包含 2。",
+          "op": "contains",
+          "args": [
+            2
+          ],
+          "id": "A"
+        },
+        {
+          "text": "第一位与第三位之和为 3。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              2
+            ],
+            3
+          ],
+          "id": "B"
+        },
+        {
+          "text": "第三位是 3。",
+          "op": "eq",
+          "args": [
+            2,
+            3
+          ],
+          "id": "C"
+        },
+        {
+          "text": "第三位小于第一位。",
+          "op": "lt",
+          "args": [
+            2,
+            0
+          ],
+          "id": "D"
+        },
+        {
+          "text": "第二位与第三位的差的绝对值为 3。",
+          "op": "absdiff",
+          "args": [
+            1,
+            2,
+            3
+          ],
+          "id": "E"
+        }
+      ],
+      "answer": "241",
+      "false_clue": "C"
+    },
+    {
+      "id": 3,
+      "title": "实验账本",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "length": 3,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "第二位是奇数。",
+          "op": "parity",
+          "args": [
+            1,
+            1
+          ],
+          "id": "A"
+        },
+        {
+          "text": "第二位与第三位之和为 6。",
+          "op": "sum",
+          "args": [
+            [
+              1,
+              2
+            ],
+            6
+          ],
+          "id": "B"
+        },
+        {
+          "text": "第一位小于第三位。",
+          "op": "lt",
+          "args": [
+            0,
+            2
+          ],
+          "id": "C"
+        },
+        {
+          "text": "第一位比第二位大 2。",
+          "op": "diff",
+          "args": [
+            0,
+            1,
+            2
+          ],
+          "id": "D"
+        },
+        {
+          "text": "第二位比第一位大 4。",
+          "op": "diff",
+          "args": [
+            1,
+            0,
+            4
+          ],
+          "id": "E"
+        }
+      ],
+      "answer": "315",
+      "false_clue": "E"
+    },
+    {
+      "id": 4,
+      "title": "错位标签",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "length": 3,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "第二位与第三位的差的绝对值为 4。",
+          "op": "absdiff",
+          "args": [
+            1,
+            2,
+            4
+          ],
+          "id": "A"
+        },
+        {
+          "text": "第一位与第三位之和为 9。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              2
+            ],
+            9
+          ],
+          "id": "B"
+        },
+        {
+          "text": "第二位小于第一位。",
+          "op": "lt",
+          "args": [
+            1,
+            0
+          ],
+          "id": "C"
+        },
+        {
+          "text": "第二位与第三位的差的绝对值为 3。",
+          "op": "absdiff",
+          "args": [
+            1,
+            2,
+            3
+          ],
+          "id": "D"
+        },
+        {
+          "text": "密码中包含 2。",
+          "op": "contains",
+          "args": [
+            2
+          ],
+          "id": "E"
+        }
+      ],
+      "answer": "425",
+      "false_clue": "A"
+    },
+    {
+      "id": 5,
+      "title": "午夜值班",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 3,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "第一位与第三位之和为 5。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              2
+            ],
+            5
+          ],
+          "id": "A"
+        },
+        {
+          "text": "密码中包含 5。",
+          "op": "contains",
+          "args": [
+            5
+          ],
+          "id": "B"
+        },
+        {
+          "text": "第二位比第三位大 2。",
+          "op": "diff",
+          "args": [
+            1,
+            2,
+            2
+          ],
+          "id": "C"
+        },
+        {
+          "text": "第一位与第二位之和为 7。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              1
+            ],
+            7
+          ],
+          "id": "D"
+        },
+        {
+          "text": "第一位与第三位的差的绝对值为 1。",
+          "op": "absdiff",
+          "args": [
+            0,
+            2,
+            1
+          ],
+          "id": "E"
+        },
+        {
+          "text": "第二位与第三位之和为 10。",
+          "op": "sum",
+          "args": [
+            [
+              1,
+              2
+            ],
+            10
+          ],
+          "id": "F"
+        }
+      ],
+      "answer": "253",
+      "false_clue": "F"
+    },
+    {
+      "id": 6,
+      "title": "三人证词",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 3,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "第一位与第二位之和为 10。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              1
+            ],
+            10
+          ],
+          "id": "A"
+        },
+        {
+          "text": "第二位是奇数。",
+          "op": "parity",
+          "args": [
+            1,
+            1
+          ],
+          "id": "B"
+        },
+        {
+          "text": "第三位小于第二位。",
+          "op": "lt",
+          "args": [
+            2,
+            1
+          ],
+          "id": "C"
+        },
+        {
+          "text": "第一位比第三位大 5。",
+          "op": "diff",
+          "args": [
+            0,
+            2,
+            5
+          ],
+          "id": "D"
+        },
+        {
+          "text": "第一位比第二位大 3。",
+          "op": "diff",
+          "args": [
+            0,
+            1,
+            3
+          ],
+          "id": "E"
+        },
+        {
+          "text": "第一位是偶数。",
+          "op": "parity",
+          "args": [
+            0,
+            0
+          ],
+          "id": "F"
+        }
+      ],
+      "answer": "631",
+      "false_clue": "A"
+    },
+    {
+      "id": 7,
+      "title": "第七码",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 3,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "全部数字之和为 11。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              1,
+              2
+            ],
+            11
+          ],
+          "id": "A"
+        },
+        {
+          "text": "第二位小于第一位。",
+          "op": "lt",
+          "args": [
+            1,
+            0
+          ],
+          "id": "B"
+        },
+        {
+          "text": "第二位小于第三位。",
+          "op": "lt",
+          "args": [
+            1,
+            2
+          ],
+          "id": "C"
+        },
+        {
+          "text": "第二位是奇数。",
+          "op": "parity",
+          "args": [
+            1,
+            1
+          ],
+          "id": "D"
+        },
+        {
+          "text": "第一位与第二位之和为 5。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              1
+            ],
+            5
+          ],
+          "id": "E"
+        },
+        {
+          "text": "第一位比第三位大 4。",
+          "op": "diff",
+          "args": [
+            0,
+            2,
+            4
+          ],
+          "id": "F"
+        }
+      ],
+      "answer": "416",
+      "false_clue": "F"
+    },
+    {
+      "id": 8,
+      "title": "双重记录",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 4,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "第四位是奇数。",
+          "op": "parity",
+          "args": [
+            3,
+            1
+          ],
+          "id": "A"
+        },
+        {
+          "text": "第一位与第三位之和为 5。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              2
+            ],
+            5
+          ],
+          "id": "B"
+        },
+        {
+          "text": "第二位比第一位大 3。",
+          "op": "diff",
+          "args": [
+            1,
+            0,
+            3
+          ],
+          "id": "C"
+        },
+        {
+          "text": "第四位比第一位大 3。",
+          "op": "diff",
+          "args": [
+            3,
+            0,
+            3
+          ],
+          "id": "D"
+        },
+        {
+          "text": "第二位是偶数。",
+          "op": "parity",
+          "args": [
+            1,
+            0
+          ],
+          "id": "E"
+        },
+        {
+          "text": "第三位与第四位之和为 7。",
+          "op": "sum",
+          "args": [
+            [
+              2,
+              3
+            ],
+            7
+          ],
+          "id": "F"
+        },
+        {
+          "text": "密码中包含 2。",
+          "op": "contains",
+          "args": [
+            2
+          ],
+          "id": "G"
+        }
+      ],
+      "answer": "3625",
+      "false_clue": "D"
+    },
+    {
+      "id": 9,
+      "title": "封存指令",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 4,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "密码中包含 1。",
+          "op": "contains",
+          "args": [
+            1
+          ],
+          "id": "A"
+        },
+        {
+          "text": "第一位与第二位之和为 9。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              1
+            ],
+            9
+          ],
+          "id": "B"
+        },
+        {
+          "text": "第四位小于第一位。",
+          "op": "lt",
+          "args": [
+            3,
+            0
+          ],
+          "id": "C"
+        },
+        {
+          "text": "第一位小于第三位。",
+          "op": "lt",
+          "args": [
+            0,
+            2
+          ],
+          "id": "D"
+        },
+        {
+          "text": "第一位与第三位之和为 11。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              2
+            ],
+            11
+          ],
+          "id": "E"
+        },
+        {
+          "text": "第三位比第二位大 4。",
+          "op": "diff",
+          "args": [
+            2,
+            1,
+            4
+          ],
+          "id": "F"
+        },
+        {
+          "text": "密码中包含 2。",
+          "op": "contains",
+          "args": [
+            2
+          ],
+          "id": "G"
+        }
+      ],
+      "answer": "5261",
+      "false_clue": "B"
+    },
+    {
+      "id": 10,
+      "title": "最后一份档案",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 4,
+      "allow_repeat": false,
+      "false_count": 1,
+      "clues": [
+        {
+          "text": "第一位是偶数。",
+          "op": "parity",
+          "args": [
+            0,
+            0
+          ],
+          "id": "A"
+        },
+        {
+          "text": "密码中包含 4。",
+          "op": "contains",
+          "args": [
+            4
+          ],
+          "id": "B"
+        },
+        {
+          "text": "第四位小于第一位。",
+          "op": "lt",
+          "args": [
+            3,
+            0
+          ],
+          "id": "C"
+        },
+        {
+          "text": "第一位与第四位之和为 9。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              3
+            ],
+            9
+          ],
+          "id": "D"
+        },
+        {
+          "text": "第三位比第二位大 3。",
+          "op": "diff",
+          "args": [
+            2,
+            1,
+            3
+          ],
+          "id": "E"
+        },
+        {
+          "text": "第一位与第二位之和为 5。",
+          "op": "sum",
+          "args": [
+            [
+              0,
+              1
+            ],
+            5
+          ],
+          "id": "F"
+        },
+        {
+          "text": "密码中包含 3。",
+          "op": "contains",
+          "args": [
+            3
+          ],
+          "id": "G"
+        }
+      ],
+      "answer": "6143",
+      "false_clue": "F"
+    }
+  ]
+}

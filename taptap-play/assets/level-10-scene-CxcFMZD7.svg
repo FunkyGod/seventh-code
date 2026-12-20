@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#1e2a3c"/><stop offset="1" stop-color="#080c13"/></linearGradient>
+    <radialGradient id="lamp" cx="0" cy="0" r="1" gradientTransform="translate(600 40) scale(620 420)" gradientUnits="userSpaceOnUse"><stop stop-color="#ffe6bb" stop-opacity=".16"/><stop offset="1" stop-color="#ffe6bb" stop-opacity="0"/></radialGradient>
+    <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#ffffff" fill-opacity=".05"/></pattern>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dy="8" stdDeviation="10" flood-opacity=".55"/></filter>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#lamp)"/>
+  <rect width="1200" height="760" fill="url(#grain)"/>
+  <path d="M28 76V28h48m1048 0h48v48M28 684v48h48m1048 0h48v-48" stroke="#6f7f96"/>
+<text x="58" y="68" fill="#9fb0c9" font-family="monospace" font-size="13" letter-spacing="3">X—07 / SCENE 10 / EVIDENCE PHOTO</text><text x="58" y="112" fill="#eef2f9" font-family="sans-serif" font-size="28" letter-spacing="3">最后一份档案 · 现场留影</text><text x="58" y="142" fill="#8b9ab2" font-family="sans-serif" font-size="13" letter-spacing="1">示意插图：物件位置与光色不参与推理</text>
+  <g filter="url(#soft)">
+  <rect x="140" y="180" width="920" height="120" fill="#1a2331" stroke="#6f829c"/>
+  <rect x="140" y="320" width="920" height="120" fill="#1a2331" stroke="#6f829c"/>
+  <rect x="140" y="460" width="920" height="120" fill="#1a2331" stroke="#6f829c"/>
+  <g fill="#a9bad2" font-family="monospace" font-size="15">
+    <text x="176" y="228">01 入职测试</text><text x="400" y="228">02 失效门禁</text><text x="624" y="228">03 实验账本</text><text x="848" y="228">04 错位标签</text>
+    <text x="176" y="368">05 午夜值班</text><text x="400" y="368">06 三人证词</text><text x="624" y="368">07 第七码</text><text x="848" y="368">08 双重记录</text>
+    <text x="176" y="508">09 封存指令</text><text x="400" y="508">10 最后一份档案</text></g>
+  <g transform="translate(700 470) rotate(-3)"><rect width="330" height="96" fill="#e6dfcd" stroke="#a89f8a"/>
+  <text x="22" y="40" fill="#2b3340" font-family="sans-serif" font-size="17">最后一份 / 原件已核对</text>
+  <path d="M22 62h250" stroke="#8d8a7e"/></g>
+  <circle cx="900" cy="500" r="12" fill="#e2798f" filter="url(#glow)"/></g>
+<path d="M0 556h1200" stroke="#3d4d63"/><path d="M0 566h1200" stroke="#26313f"/><rect x="140" y="596" width="150" height="34" fill="#1b2432" stroke="#4a5a71" transform="rotate(-2 215 613)"/><path d="M158 610h116M158 620h74" stroke="#66788f"/><text x="1014" y="96" fill="#7d8ea6" font-family="monospace" font-size="11" letter-spacing="3">03:12</text><text x="1004" y="74" fill="#7d8ea6" font-family="monospace" font-size="12" letter-spacing="3">PHOTO 10</text><path d="M58 660h1084" stroke="#5d6e86"/><text x="58" y="690" fill="#c3d1e6" font-family="sans-serif" font-size="14" letter-spacing="2">十份档案归位，最后一份仍封着。</text><text x="905" y="690" fill="#7d8ea6" font-family="monospace" font-size="9" letter-spacing="2">QIDENG STATION / ARCHIVE DIVISION</text><g transform="rotate(-5 1075 636)"><rect x="978" y="606" width="196" height="56" stroke="#e2798f" stroke-width="2"/><text x="1000" y="642" fill="#f0a0b3" font-family="sans-serif" font-size="19" letter-spacing="4">现场照片</text></g>  <path d="M0 760 420 250h150L240 760z" fill="#dfe9ff" fill-opacity=".025"/>
+  <radialGradient id="vig" cx="0" cy="0" r="1" gradientTransform="translate(600 380) scale(700 460)" gradientUnits="userSpaceOnUse"><stop stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".62"/></radialGradient>
+  <rect width="1200" height="760" fill="url(#vig)"/>
+</svg>

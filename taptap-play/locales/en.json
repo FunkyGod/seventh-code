@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Seventh Code: Anomaly Archive",
+    "desc": "Exactly one record is false in every case. Read the evidence board, work out the unique code, point out the forged record and unseal ten archived files.",
+    "howto": [
+      "Read every record on the case board",
+      "Deduce the code and pick one false record",
+      "Submit to verify and open the sealed original"
+    ],
+    "hint": "Exactly one record is false in each case",
+    "tags": [
+      "Puzzle",
+      "Story"
+    ]
+  },
+  "ui": {
+    "levelProgress": "Case {level}",
+    "statusProgress": "Case {level} · Unverified",
+    "demoMissed": "Hypothesis rejected · Replaying"
+  }
+}

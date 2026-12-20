@@ -1,0 +1,15 @@
+{
+ "note": "玩法演示题，不属于正式十关，也不是任何一关的答案。",
+ "title": "玩法演示",
+ "digits": [1, 2, 3],
+ "length": 2,
+ "allow_repeat": false,
+ "false_count": 1,
+ "clues": [
+  {"id": "A", "text": "第一位是 1。", "op": "eq", "args": [0, 1]},
+  {"id": "B", "text": "全部数字之和为 3。", "op": "sum", "args": [[0, 1], 3]},
+  {"id": "C", "text": "密码中包含 2。", "op": "contains", "args": [2]}
+ ],
+ "answer": "21",
+ "false_clue": "A"
+}

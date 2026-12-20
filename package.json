@@ -1,0 +1,23 @@
+{
+  "name": "seventh-code-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode browser --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build --mode browser",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "playwright test",
+    "build:xhs": "tsc --noEmit && vite build --mode xhs && node scripts/fix_xhs_html.mjs",
+    "check:release": "python scripts/check_release.py",
+    "release:check": "npm run build && npm run build:xhs && npx playwright test && python scripts/release_gate.py",
+    "check:docs": "python scripts/check_docs_claims.py",
+    "build:tap": "tsc --noEmit && vite build --mode tap && node scripts/sync_tap.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@vitejs/plugin-legacy": "^8.2.4",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

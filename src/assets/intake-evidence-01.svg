@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="desk" x1="40" y1="0" x2="1150" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#293444"/><stop offset=".6" stop-color="#121923"/><stop offset="1" stop-color="#090d15"/></linearGradient>
+    <linearGradient id="sheet" x2="0" y2="230" gradientUnits="userSpaceOnUse"><stop stop-color="#303b4b"/><stop offset="1" stop-color="#1d2634"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#b4c5df" stroke-opacity=".035"/></pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#03060c" flood-opacity=".55"/></filter>
+    <g id="card"><rect width="344" height="205" rx="3" fill="url(#sheet)" stroke="#7a879d"/><path d="M18 63h308M18 166h308" stroke="#6f7e95" stroke-opacity=".55"/><rect x="20" y="17" width="31" height="32" stroke="#9caac0"/><text x="66" y="39" fill="#acbbd1" font-family="sans-serif" font-size="13">入库条件 / 工作副本</text><text x="22" y="190" fill="#a9bad3" font-family="sans-serif" font-size="12">完整条件 · 待核验</text><path d="M300 17h24v24" stroke="#9ba9bc"/></g>
+  </defs>
+  <rect width="1200" height="760" rx="4" fill="url(#desk)"/><rect width="1200" height="760" fill="url(#grid)"/>
+  <path d="M30 74V30h44m1052 0h44v44M30 686v44h44m1052 0h44v-44" stroke="#78879e" stroke-opacity=".65"/>
+  <path d="M61 87h696" stroke="#728198" stroke-opacity=".5"/>
+  <text x="62" y="61" fill="#a8bbd6" font-family="monospace" font-size="13" letter-spacing="3">X—07 / INTAKE VERIFICATION</text>
+  <text x="62" y="116" fill="#edf2fa" font-family="sans-serif" font-size="26" letter-spacing="3">入职测试 · 四张条件卡</text>
+  <g transform="translate(66 148) rotate(-1 175 110)" filter="url(#shadow)"><use href="#card"/><text x="28" y="41" fill="#e4edf9" font-family="monospace" font-size="22">A</text><text x="23" y="119" fill="#edf2fa" font-family="sans-serif" font-size="26">全部数字之和为 5。</text></g>
+  <g transform="translate(435 151) rotate(1 175 110)" filter="url(#shadow)"><use href="#card"/><text x="28" y="41" fill="#e4edf9" font-family="monospace" font-size="22">B</text><text x="23" y="119" fill="#edf2fa" font-family="sans-serif" font-size="26">全部数字之和为 3。</text></g>
+  <g transform="translate(66 383) rotate(.7 175 110)" filter="url(#shadow)"><use href="#card"/><text x="28" y="41" fill="#e4edf9" font-family="monospace" font-size="22">C</text><text x="23" y="119" fill="#edf2fa" font-family="sans-serif" font-size="24">密码中包含 1。</text></g>
+  <g transform="translate(435 385) rotate(-.6 175 110)" filter="url(#shadow)"><use href="#card"/><text x="28" y="41" fill="#e4edf9" font-family="monospace" font-size="22">D</text><text x="23" y="119" fill="#edf2fa" font-family="sans-serif" font-size="26">第一位是 1。</text></g>
+  <g transform="translate(830 149)" filter="url(#shadow)">
+    <rect width="292" height="439" rx="8" fill="#141c28" stroke="#7c5367"/><rect x="14" y="14" width="264" height="411" rx="4" stroke="#38465c"/>
+    <circle cx="29" cy="29" r="3" fill="#8d9db7"/><circle cx="263" cy="29" r="3" fill="#8d9db7"/>
+    <text x="37" y="64" fill="#b7c6df" font-family="monospace" font-size="11" letter-spacing="2">PASSWORD TERMINAL</text><circle cx="252" cy="61" r="4" fill="#ee6f86"/>
+    <rect x="34" y="91" width="224" height="113" rx="3" fill="#080c14" stroke="#64748e"/><rect x="58" y="108" width="72" height="69" rx="2" stroke="#596a83"/><rect x="162" y="108" width="72" height="69" rx="2" stroke="#596a83"/>
+    <path d="M76 143h36m68 0h36" stroke="#a5b4cd" stroke-width="3"/>
+    <text x="78" y="192" fill="#91a3c0" font-family="sans-serif" font-size="10">第一位</text><text x="181" y="192" fill="#91a3c0" font-family="sans-serif" font-size="10">第二位</text>
+    <g fill="#283447" stroke="#73819a"><rect x="34" y="230" width="63" height="51" rx="2"/><rect x="115" y="230" width="63" height="51" rx="2"/><rect x="195" y="230" width="63" height="51" rx="2"/></g>
+    <g fill="#e7edf7" font-family="monospace" font-size="25"><text x="58" y="264">1</text><text x="139" y="264">2</text><text x="219" y="264">3</text></g>
+    <rect x="34" y="303" width="224" height="47" rx="2" fill="#9d2d44" stroke="#d5657d"/><text x="92" y="334" fill="#fff3f7" font-family="sans-serif" font-size="16" letter-spacing="4">核验</text><path d="M53 382h186M53 389h186M53 396h186" stroke="#4a5870" stroke-width="2"/>
+  </g>
+  <path d="M63 634h1059" stroke="#6a7890" stroke-opacity=".5"/>
+  <text x="64" y="673" fill="#ee95a5" font-family="sans-serif" font-size="20">2 位密码 / 仅用 1、2、3 / 数字不重复 / 恰好 1 条假记录</text>
+  <text x="64" y="707" fill="#9eafc9" font-family="sans-serif" font-size="13">证据摆放示意 · 图中条件与文字卡一致 · 物件位置、色差和编号不构成额外线索</text>
+</svg>

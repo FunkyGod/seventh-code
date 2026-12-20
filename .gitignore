@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+dist-xhs/
+dist-tap/
+test-results/
+playwright-report/
+.vite/
+
+# local-only working material (not part of the published repository)
+dev-server.log
+nul
+opendesign-projects/
+playtest/
+artifacts/
+release/
+taptap-play/.xd-quality/
+taptap-play/.taptap-play/
+taptap-play/.taptap-play.json

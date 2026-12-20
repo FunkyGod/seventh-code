@@ -1,0 +1,20 @@
+DESIGN VALIDATION v2.0
+PASS L01: candidates=6, unique=1, code=12, false=A, force=2, refute=1, pin=1, redundant=1, D=27.3, contract=matched, document=matched
+PASS L02: candidates=24, unique=1, code=132, false=C, force=3, refute=1, pin=1, redundant=1, D=39.3, contract=matched, document=matched
+PASS L03: candidates=60, unique=1, code=213, false=A, force=3, refute=1, pin=0, redundant=1, D=45.9, contract=matched, document=matched
+PASS L04: candidates=60, unique=1, code=124, false=D, force=4, refute=1, pin=0, redundant=0, D=49.2, contract=matched, document=matched
+PASS L05: candidates=120, unique=1, code=152, false=A, force=4, refute=2, pin=1, redundant=1, D=52.9, contract=matched, document=matched
+PASS L06: candidates=120, unique=1, code=125, false=B, force=4, refute=3, pin=1, redundant=1, D=56.2, contract=matched, document=matched
+PASS L07: candidates=120, unique=1, code=263, false=A, force=5, refute=3, pin=0, redundant=1, D=66.5, contract=matched, document=matched
+PASS L08: candidates=360, unique=1, code=2154, false=B, force=5, refute=3, pin=0, redundant=1, D=69.3, contract=matched, document=matched
+PASS L09: candidates=360, unique=1, code=3451, false=H, force=6, refute=3, pin=0, redundant=1, D=73.3, contract=matched, document=matched
+PASS L10: candidates=360, unique=1, code=4352, false=E, force=6, refute=3, pin=0, redundant=1, D=73.3, contract=matched, document=matched
+PASS exhaustive candidates checked: 1590
+PASS difficulty: contract R1-R4 matched, D non-decreasing, bands disjoint
+PASS documents: 12; levels: 10; hints: 30; story chapters: 10; local links: valid
+DIFFICULTY CURVE: 27.3 → 39.3 → 45.9 → 49.2 → 52.9 → 56.2 → 66.5 → 69.3 → 73.3 → 73.3
+PLAYTEST (LLM 代理): 3 轮 × 10 关，首交通过 28/30，用时中位数 1 → 2 → 2 → 2 → 2 → 3 → 3 → 4 → 5 → 6 分钟，单调不降
+LIMIT: 契约与 D 是设计推断（机器可复核）；盲测用时来自 LLM 代理，不等于人类实测；平台 QA 仍未开始。
+BUILD: dist 存在；是否新鲜由 release_gate.py 检查
+TESTS: 最近一次 last-run: passed（失败 0）
+RESULT: ALL CHECKS PASSED

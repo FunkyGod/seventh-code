@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+<rect width="1080" height="1440" fill="#090b10"/>
+<rect x="54" y="54" width="972" height="1332" fill="none" stroke="#6f2732" stroke-width="3"/>
+<rect x="96" y="120" width="888" height="16" fill="#5b1e26"/>
+
+<text x="540" y="300" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="34" fill="#b08a63" letter-spacing="10">ANOMALY DOSSIER / X—07</text>
+<text x="540" y="470" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="132" fill="#f3e8d3">第七码</text>
+<text x="540" y="560" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="62" fill="#b8444f">异常档案室</text>
+<line x1="250" y1="620" x2="830" y2="620" stroke="#4b5260" stroke-width="2"/>
+<text x="540" y="720" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="46" fill="#e9dcc4">我做了一个找假记录的数字解谜游戏｜10 份异常档案</text>
+<text x="540" y="800" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="34" fill="#9aa4b2">每关恰好一条假记录。找出密码，再指认那张伪证。</text>
+<g fill="none" stroke="#8a3a44" stroke-width="3"><circle cx="540" cy="1010" r="150"/><circle cx="540" cy="1010" r="126" stroke-dasharray="8 9"/></g>
+<text x="540" y="1000" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="88" fill="#e9c79b">10</text>
+<text x="540" y="1058" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="26" fill="#c9b79a">FILES / ONE TRUTH</text>
+<text x="540" y="1260" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="28" fill="#7f8794">无倒计时 · 可暂停 · 三级提示 · 单人十关</text>
+</svg>

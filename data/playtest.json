@@ -1,0 +1,208 @@
+{
+ "schema_version": 1,
+ "note": "2026-12 盲测：三名未接触题库的子 agent，只拿题面（无答案、无原件）求解；minutes 为各自报告的真实推进时间，非人类实测。 08—10 的题面在 v2.1 重排，这三关的旧用时仅作历史记录，需重跑盲测。",
+ "runs": [
+  {
+   "agent": "A",
+   "order": "1→10",
+   "results": [
+    {
+     "level": 1,
+     "minutes": 1,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 2,
+     "minutes": 1,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 3,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 4,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 5,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 6,
+     "minutes": 3,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 7,
+     "minutes": 3,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 8,
+     "minutes": 3,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 9,
+     "minutes": 5,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 10,
+     "minutes": 5,
+     "hint": 0,
+     "first_try": true
+    }
+   ]
+  },
+  {
+   "agent": "B",
+   "order": "8→10→6→1→3→9→2→7→4→5",
+   "results": [
+    {
+     "level": 8,
+     "minutes": 4,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 10,
+     "minutes": 6,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 6,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 1,
+     "minutes": 1,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 3,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 9,
+     "minutes": 5,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 2,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 7,
+     "minutes": 3,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 4,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 5,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    }
+   ]
+  },
+  {
+   "agent": "C",
+   "order": "1→10",
+   "results": [
+    {
+     "level": 1,
+     "minutes": 1,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 2,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 3,
+     "minutes": 2,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 4,
+     "minutes": 3,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 5,
+     "minutes": 3,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 6,
+     "minutes": 3,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 7,
+     "minutes": 4,
+     "hint": 0,
+     "first_try": true
+    },
+    {
+     "level": 8,
+     "minutes": 5,
+     "hint": 0,
+     "first_try": false
+    },
+    {
+     "level": 9,
+     "minutes": 6,
+     "hint": 0,
+     "first_try": false
+    },
+    {
+     "level": 10,
+     "minutes": 6,
+     "hint": 0,
+     "first_try": true
+    }
+   ]
+  }
+ ],
+ "blockers": {
+  "8": "C 与 E 先把第三、四位压到 (5,3)，但仍有多组并列；第二与第四相差 1 只留下 2，第一次把第二位填成 1。",
+  "9": "A、G 先把第四位压到 2（4 会破坏 G），再让 E 与 B 定第二位，第一次漏了「包含 5」。"
+ }
+}

@@ -1,0 +1,706 @@
+{
+  "schema_version": 1,
+  "note": "十关难度契约：唯一的难度事实来源。指标定义见 scripts/difficulty.py 顶部注释与 docs/10-难度梯次.md；题面、提示门槛、验证与测试都读这里，不在别处另写一份。",
+  "metrics": {
+    "space": "解空间：数字域内不重复的全排列数量，只作工作量上界",
+    "force": "强制子集：只用真卡（不含假卡）+ 每位不重复，最少几张卡能把答案逼到唯一",
+    "refute": "伪证驳回宽度：最少几张真卡联用才能把假卡证成矛盾",
+    "pin": "单卡钉位数：一张卡为真时，它独自能锁死的位次数（2 以上等于白送答案）",
+    "redundancy": "冗余卡：删掉后题面仍唯一为真的卡数（0 才算每张卡都在承重，等价于 force 等于真卡数）",
+    "score": "D 合成分 0—100，只用于排序与回归断言，不等于玩家体感；最终判据是盲测用时"
+  },
+  "bands": [
+    {
+      "id": 1,
+      "name": "入门",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "minutes": "0—4",
+      "hintGate": {
+        "h2": 0,
+        "h3": 0
+      },
+      "copy": "提示随时可看，不用先试错"
+    },
+    {
+      "id": 2,
+      "name": "进阶",
+      "levels": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "minutes": "4—9",
+      "hintGate": {
+        "h2": 1,
+        "h3": 2
+      },
+      "copy": "H2 需先提交失败 1 次，H3 需 2 次"
+    },
+    {
+      "id": 3,
+      "name": "高阶",
+      "levels": [
+        8,
+        9,
+        10
+      ],
+      "minutes": "8—14",
+      "hintGate": {
+        "h2": 2,
+        "h3": 3
+      },
+      "copy": "H2 需先提交失败 2 次，H3 需 3 次"
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "tier": 1,
+      "action": "读卡即定位",
+      "actionDetail": "两张卡直接冲突，排除后答案立刻出现；只教规则，不设分支。",
+      "digits": [
+        1,
+        2,
+        3
+      ],
+      "length": 2,
+      "cards": 4,
+      "minutes": [
+        1.5,
+        2.5
+      ],
+      "hintGate": {
+        "h2": 0,
+        "h3": 0
+      },
+      "rules": {
+        "maxPin": 2,
+        "minForce": 2,
+        "minRefute": 1,
+        "maxRedundancy": 1,
+        "minFamilies": 3,
+        "minOps": 3,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 6
+      },
+      "require": {
+        "ops": [
+          "eq",
+          "sum",
+          "contains"
+        ],
+        "clashPair": true,
+        "nearDuplicatePair": true,
+        "totalSum": true,
+        "mapping": false,
+        "crossReference": false,
+        "counts": {}
+      },
+      "forbid": {
+        "nearDuplicatePair": false,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "ordinal",
+        "digits": "numeral"
+      },
+      "shortcuts": [
+        "单卡即给整码",
+        "需要三段以上的分支"
+      ]
+    },
+    {
+      "id": 2,
+      "tier": 2,
+      "action": "单卡假设检验",
+      "actionDetail": "必须先把某张卡当真，才发现它和其余卡凑不出合法密码；一次假设就能定位假卡。",
+      "digits": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "length": 3,
+      "cards": 5,
+      "minutes": [
+        3,
+        4.5
+      ],
+      "hintGate": {
+        "h2": 0,
+        "h3": 0
+      },
+      "rules": {
+        "maxPin": 2,
+        "minForce": 2,
+        "minRefute": 1,
+        "maxRedundancy": 1,
+        "minFamilies": 3,
+        "minOps": 3,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 24
+      },
+      "require": {
+        "ops": [
+          "contains",
+          "sum",
+          "absdiff"
+        ],
+        "clashPair": false,
+        "nearDuplicatePair": false,
+        "totalSum": false,
+        "mapping": false,
+        "crossReference": false,
+        "counts": {}
+      },
+      "forbid": {
+        "nearDuplicatePair": true,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "ordinal",
+        "digits": "numeral"
+      },
+      "shortcuts": [
+        "两张赋值卡就给出全部位次"
+      ]
+    },
+    {
+      "id": 3,
+      "tier": 3,
+      "action": "对冲卡对",
+      "actionDetail": "两张卡描述同一对位次的反向关系，必有一假；必须比较两张卡各自的后果，再决定留哪一张。",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "length": 3,
+      "cards": 5,
+      "minutes": [
+        4,
+        5.5
+      ],
+      "hintGate": {
+        "h2": 0,
+        "h3": 0
+      },
+      "rules": {
+        "maxPin": 1,
+        "minForce": 2,
+        "minRefute": 1,
+        "maxRedundancy": 1,
+        "minFamilies": 3,
+        "minOps": 3,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 60
+      },
+      "require": {
+        "ops": [
+          "sum",
+          "diff"
+        ],
+        "clashPair": true,
+        "nearDuplicatePair": true,
+        "totalSum": false,
+        "mapping": false,
+        "crossReference": false,
+        "counts": {
+          "sum": 2
+        }
+      },
+      "forbid": {
+        "nearDuplicatePair": false,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "ordinal",
+        "digits": "numeral"
+      },
+      "shortcuts": [
+        "两张对冲卡能被单张赋值卡直接决定"
+      ]
+    },
+    {
+      "id": 4,
+      "tier": 4,
+      "action": "映射参与推理",
+      "actionDetail": "标签（蓝圆、白方、黄三角）到锁位的对照必须真的换位才能读题；另有两张卡只差一个常数，必须先判定哪张被改过。",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "length": 3,
+      "cards": 5,
+      "minutes": [
+        4,
+        6
+      ],
+      "hintGate": {
+        "h2": 1,
+        "h3": 2
+      },
+      "rules": {
+        "maxPin": 1,
+        "minForce": 4,
+        "minRefute": 1,
+        "maxRedundancy": 0,
+        "minFamilies": 3,
+        "minOps": 3,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 60
+      },
+      "require": {
+        "ops": [
+          "sum",
+          "diff"
+        ],
+        "clashPair": true,
+        "nearDuplicatePair": true,
+        "totalSum": false,
+        "mapping": true,
+        "crossReference": false,
+        "counts": {
+          "sum": 2
+        }
+      },
+      "forbid": {
+        "nearDuplicatePair": false,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "labels",
+        "positionNames": [
+          "蓝圆标位",
+          "白方标位",
+          "黄三角标位"
+        ],
+        "digits": "numeral"
+      },
+      "shortcuts": [
+        "对照表只是装饰，读卡不必换位"
+      ]
+    },
+    {
+      "id": 5,
+      "tier": 5,
+      "action": "联立消元",
+      "actionDetail": "读数要先换成本关编码；没有一张卡能单独判定任何一位，必须两张相加或相减消去一位，才能继续往下推。",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 3,
+      "cards": 6,
+      "minutes": [
+        5,
+        7
+      ],
+      "hintGate": {
+        "h2": 1,
+        "h3": 2
+      },
+      "rules": {
+        "maxPin": 1,
+        "minForce": 4,
+        "minRefute": 2,
+        "maxRedundancy": 1,
+        "minFamilies": 4,
+        "minOps": 4,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 120
+      },
+      "require": {
+        "ops": [
+          "sum",
+          "diff",
+          "lt",
+          "eq"
+        ],
+        "clashPair": false,
+        "nearDuplicatePair": false,
+        "totalSum": false,
+        "mapping": true,
+        "crossReference": false,
+        "counts": {}
+      },
+      "forbid": {
+        "nearDuplicatePair": false,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "ordinal",
+        "digits": "time"
+      },
+      "shortcuts": [
+        "单卡锁定两位",
+        "时刻对照表只是装饰"
+      ]
+    },
+    {
+      "id": 6,
+      "tier": 6,
+      "action": "分支收束",
+      "actionDetail": "假设某张卡为假会分出两条分支，每条都要被不同的一条真卡否决；必须把两支都走完才能确定假卡。",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 3,
+      "cards": 6,
+      "minutes": [
+        6,
+        8
+      ],
+      "hintGate": {
+        "h2": 1,
+        "h3": 2
+      },
+      "rules": {
+        "maxPin": 1,
+        "minForce": 4,
+        "minRefute": 3,
+        "maxRedundancy": 1,
+        "minFamilies": 4,
+        "minOps": 4,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 120
+      },
+      "require": {
+        "ops": [
+          "sum",
+          "diff",
+          "parity",
+          "lt"
+        ],
+        "clashPair": false,
+        "nearDuplicatePair": false,
+        "totalSum": false,
+        "mapping": false,
+        "crossReference": false,
+        "counts": {
+          "parity": 1
+        }
+      },
+      "forbid": {
+        "nearDuplicatePair": false,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "ordinal",
+        "digits": "numeral"
+      },
+      "shortcuts": [
+        "一张卡单独锁定两位",
+        "假卡能被单张真卡否决"
+      ]
+    },
+    {
+      "id": 7,
+      "tier": 7,
+      "action": "聚合约束",
+      "actionDetail": "符号对照要真的用上；总和与次序类卡联合收紧，必须先算上界与下界，才能排除看起来成立的组合。",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 3,
+      "cards": 7,
+      "minutes": [
+        7,
+        9
+      ],
+      "hintGate": {
+        "h2": 1,
+        "h3": 2
+      },
+      "rules": {
+        "maxPin": 0,
+        "minForce": 5,
+        "minRefute": 3,
+        "maxRedundancy": 1,
+        "minFamilies": 4,
+        "minOps": 4,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 120
+      },
+      "require": {
+        "ops": [
+          "sum",
+          "lt",
+          "contains"
+        ],
+        "clashPair": false,
+        "nearDuplicatePair": false,
+        "totalSum": true,
+        "mapping": true,
+        "crossReference": false,
+        "counts": {
+          "lt": 2,
+          "contains": 1
+        }
+      },
+      "forbid": {
+        "nearDuplicatePair": true,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "ordinal",
+        "digits": "symbol"
+      },
+      "shortcuts": [
+        "任何一张卡直接说出某一位",
+        "假卡只需一张真卡即可否决"
+      ]
+    },
+    {
+      "id": 8,
+      "tier": 8,
+      "action": "禁则推理",
+      "actionDetail": "四位密码；把「每位不重复」本身当判定工具：两个条件推出同一位出现两次时结论直接作废，不靠算术。",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 4,
+      "cards": 7,
+      "minutes": [
+        8,
+        10
+      ],
+      "hintGate": {
+        "h2": 2,
+        "h3": 3
+      },
+      "rules": {
+        "maxPin": 0,
+        "minForce": 5,
+        "minRefute": 3,
+        "maxRedundancy": 1,
+        "minFamilies": 4,
+        "minOps": 4,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 360
+      },
+      "require": {
+        "ops": [
+          "lt",
+          "sum",
+          "parity"
+        ],
+        "clashPair": false,
+        "nearDuplicatePair": false,
+        "totalSum": false,
+        "mapping": false,
+        "crossReference": false,
+        "counts": {
+          "lt": 2
+        }
+      },
+      "forbid": {
+        "nearDuplicatePair": true,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "ordinal",
+        "digits": "numeral"
+      },
+      "shortcuts": [
+        "同位数只差常数的一对卡（可直接对比出假卡）"
+      ],
+      "falseSource": {
+        "op": "lt",
+        "args": [
+          1,
+          2
+        ]
+      },
+      "answerMust": [
+        {
+          "op": "lt",
+          "args": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "tier": 9,
+      "action": "边界排除",
+      "actionDetail": "四位密码、八张卡；先判死越出数字域的推法（两式一加就超过最大数字），再谈候选。两套来源都不作信任凭据。",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 4,
+      "cards": 8,
+      "minutes": [
+        9,
+        12
+      ],
+      "hintGate": {
+        "h2": 2,
+        "h3": 3
+      },
+      "rules": {
+        "maxPin": 0,
+        "minForce": 6,
+        "minRefute": 3,
+        "maxRedundancy": 1,
+        "minFamilies": 4,
+        "minOps": 4,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 360
+      },
+      "require": {
+        "ops": [
+          "sum",
+          "lt",
+          "diff"
+        ],
+        "clashPair": false,
+        "nearDuplicatePair": false,
+        "totalSum": false,
+        "mapping": false,
+        "crossReference": false,
+        "counts": {}
+      },
+      "forbid": {
+        "nearDuplicatePair": true,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "ordinal",
+        "digits": "numeral"
+      },
+      "shortcuts": [
+        "单卡锁定两位",
+        "越界推法不必验算"
+      ],
+      "falseSource": {
+        "op": "sum",
+        "args": [
+          [
+            0,
+            1
+          ],
+          7
+        ]
+      },
+      "answerMust": [
+        {
+          "op": "sum",
+          "args": [
+            [
+              0,
+              1
+            ],
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "tier": 10,
+      "action": "跨关引用",
+      "actionDetail": "四位密码、八张卡；题面引用第 8、9 关复原出的原文，且没有任何一张卡能单独定位两位，没有可退的安全网。",
+      "digits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "length": 4,
+      "cards": 8,
+      "minutes": [
+        10,
+        14
+      ],
+      "hintGate": {
+        "h2": 2,
+        "h3": 3
+      },
+      "rules": {
+        "maxPin": 0,
+        "minForce": 6,
+        "minRefute": 3,
+        "maxRedundancy": 1,
+        "minFamilies": 5,
+        "minOps": 5,
+        "maxContains": 1,
+        "maxSamePair": 2,
+        "minSpace": 360
+      },
+      "require": {
+        "ops": [
+          "sum",
+          "lt",
+          "parity",
+          "contains"
+        ],
+        "clashPair": false,
+        "nearDuplicatePair": false,
+        "totalSum": false,
+        "mapping": false,
+        "crossReference": true,
+        "counts": {}
+      },
+      "forbid": {
+        "nearDuplicatePair": true,
+        "clashPair": false
+      },
+      "style": {
+        "positions": "ordinal",
+        "digits": "numeral"
+      },
+      "shortcuts": [
+        "单卡锁定两位",
+        "与真卡近重复的伪证"
+      ]
+    }
+  ]
+}

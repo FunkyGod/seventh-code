@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+<rect width="1080" height="1440" fill="#090b10"/>
+<rect x="54" y="54" width="972" height="1332" fill="none" stroke="#6f2732" stroke-width="3"/>
+<rect x="96" y="120" width="888" height="16" fill="#5b1e26"/>
+
+<text x="96" y="220" font-family="ui-monospace, Consolas, monospace" font-size="28" fill="#b08a63" letter-spacing="8">02 / TWO ANSWERS</text>
+<text x="96" y="330" font-family="Songti SC, SimSun, serif" font-size="64" fill="#f0e6d2">密码与伪证，一起提交</text>
+<text x="96" y="400" font-family="Songti SC, SimSun, serif" font-size="32" fill="#9aa4b2">只对一半不会给半答案，避免把提交变成验证器。</text>
+<g transform="translate(120,520)">
+ <rect width="380" height="120" rx="6" fill="#0f141b" stroke="#3e4a5c"/>
+ <text x="24" y="40" font-family="ui-monospace, Consolas, monospace" font-size="22" fill="#8f97a4">PASSWORD</text>
+ <text x="24" y="92" font-family="ui-monospace, Consolas, monospace" font-size="46" fill="#e9c79b">1 2</text>
+ <rect x="430" y="0" width="410" height="120" rx="6" fill="#0f141b" stroke="#5a3a3f"/>
+ <text x="454" y="40" font-family="ui-monospace, Consolas, monospace" font-size="22" fill="#8f97a4">FALSE RECORD</text>
+ <text x="454" y="92" font-family="Songti SC, SimSun, serif" font-size="40" fill="#d9cfba">B</text>
+ <rect x="0" y="180" width="840" height="520" rx="8" fill="#12161e" stroke="#3a4352"/>
+ <g fill="#1b2230" stroke="#435066">
+  <rect x="40" y="240" width="110" height="110" rx="8"/><rect x="180" y="240" width="110" height="110" rx="8"/><rect x="320" y="240" width="110" height="110" rx="8"/>
+  <rect x="40" y="380" width="110" height="110" rx="8"/><rect x="180" y="380" width="110" height="110" rx="8"/>
+ </g>
+ <text x="76" y="310" font-family="ui-monospace, Consolas, monospace" font-size="48" fill="#c9b79a">1</text>
+ <text x="216" y="310" font-family="ui-monospace, Consolas, monospace" font-size="48" fill="#c9b79a">2</text>
+ <text x="356" y="310" font-family="ui-monospace, Consolas, monospace" font-size="48" fill="#c9b79a">3</text>
+ <text x="76" y="450" font-family="ui-monospace, Consolas, monospace" font-size="48" fill="#c9b79a">4</text>
+ <text x="216" y="450" font-family="ui-monospace, Consolas, monospace" font-size="48" fill="#c9b79a">5</text>
+ <text x="520" y="310" font-family="Songti SC, SimSun, serif" font-size="34" fill="#d9cfba">候选笔记只记录</text>
+ <text x="520" y="360" font-family="Songti SC, SimSun, serif" font-size="34" fill="#d9cfba">你的推测，</text>
+ <text x="520" y="410" font-family="Songti SC, SimSun, serif" font-size="34" fill="#d9cfba">不替你排除。</text>
+</g>
+<text x="120" y="1290" font-family="Songti SC, SimSun, serif" font-size="30" fill="#8f97a4">允许标多张存疑；真正提交的假记录只能有一张。</text>
+</svg>

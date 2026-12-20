@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="back" x2="0" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#243043"/><stop offset="1" stop-color="#0c111b"/></linearGradient>
+    <pattern id="ruled" width="10" height="34" patternUnits="userSpaceOnUse"><path d="M0 33h10" stroke="#9caec9" stroke-opacity=".04"/></pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dy="7" stdDeviation="8" flood-opacity=".5"/></filter>
+    <g id="sheet"><rect width="465" height="408" fill="#263144" stroke="#8798b4"/><rect width="465" height="408" fill="url(#ruled)"/><path d="M24 73h417M24 322h417" stroke="#667790"/><rect x="25" y="24" width="34" height="34" stroke="#a3b2cc"/><text x="33" y="49" fill="#e6edf8" font-family="monospace" font-size="23">B</text><path d="M28 381h7m5 0h3m5 0h12m5 0h4m6 0h8m4 0h4m6 0h11" stroke="#a1b2cd" stroke-width="8"/><path d="M397 21h42v31" stroke="#93a1ba"/></g>
+  </defs>
+  <rect width="1200" height="760" fill="url(#back)"/>
+  <path d="M30 74V30h44m1052 0h44v44M30 686v44h44m1052 0h44v-44" stroke="#78879e"/>
+  <text x="62" y="71" fill="#afc1df" font-family="monospace" font-size="13" letter-spacing="3">X—07 / ORIGINAL DOCUMENT COMPARISON</text>
+  <text x="62" y="118" fill="#edf1fa" font-family="sans-serif" font-size="29" letter-spacing="3">入库清单 · 原件与副本核对</text>
+  <g transform="translate(70 158) rotate(-1 235 200)" filter="url(#shadow)">
+    <use href="#sheet"/><text x="76" y="49" fill="#bac7dd" font-family="sans-serif" font-size="16">工作副本 / 修改后的条件</text>
+    <text x="28" y="147" fill="#a7b6cf" font-family="sans-serif" font-size="14">副本记载</text><text x="28" y="201" fill="#e8edf7" font-family="sans-serif" font-size="35">第二位是 2。</text><path d="M25 190h245" stroke="#f17e95" stroke-width="2"/><path d="M202 212c22 23 45 22 66 11" stroke="#f17e95" stroke-width="2"/>
+    <text x="28" y="275" fill="#f3a3b5" font-family="sans-serif" font-size="16">与封存原件不一致</text><text x="28" y="356" fill="#acbdd6" font-family="monospace" font-size="12">WORKING COPY / TRANSCRIPTION</text>
+  </g>
+  <g transform="translate(652 158) rotate(1 235 200)" filter="url(#shadow)">
+    <use href="#sheet"/><text x="76" y="49" fill="#d1ddef" font-family="sans-serif" font-size="16">封存原件 / 入库时的条件</text>
+    <text x="28" y="147" fill="#b6c8e2" font-family="sans-serif" font-size="14">原件记载</text><text x="28" y="201" fill="#f2f6fc" font-family="sans-serif" font-size="35">第二位是 3。</text><ellipse cx="191" cy="189" rx="25" ry="31" transform="rotate(-10 191 189)" stroke="#ff91aa" stroke-width="2"/>
+    <path d="m220 222 31 26h92" stroke="#ff91aa" stroke-width="2"/><text x="258" y="278" fill="#ffb2c4" font-family="sans-serif" font-size="16">真实数字为 3</text><text x="28" y="356" fill="#c5d2e8" font-family="monospace" font-size="12">SEALED ORIGINAL / TRANSCRIPTION</text>
+  </g>
+  <path d="M556 362h74m-15-14 15 14-15 14" stroke="#ef879d" stroke-width="2"/><text x="555" y="399" fill="#b3c3dc" font-family="sans-serif" font-size="13">核对</text>
+  <path d="M65 611h1060" stroke="#687a96"/>
+  <circle cx="87" cy="648" r="5" fill="#c5d1e5"/><path d="M104 648h212" stroke="#788ba8"/><circle cx="333" cy="648" r="5" fill="#ed819a"/>
+  <text x="76" y="680" fill="#c6d5ec" font-family="sans-serif" font-size="14">入库</text><text x="316" y="680" fill="#f2a5b9" font-family="sans-serif" font-size="14">更正</text>
+  <text x="405" y="652" fill="#cedaef" font-family="sans-serif" font-size="16">更正时间晚于入库时间，副本内容曾被改写。</text>
+  <g transform="rotate(-6 1012 669)"><rect x="905" y="637" width="217" height="59" stroke="#ec879d" stroke-width="2"/><rect x="911" y="643" width="205" height="47" stroke="#ec879d"/><text x="928" y="675" fill="#f4a3b7" font-family="sans-serif" font-size="21" letter-spacing="5">原件已核对</text></g>
+</svg>

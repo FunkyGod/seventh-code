@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<rect width="1024" height="1024" rx="180" fill="#090b10"/>
+<rect x="64" y="64" width="896" height="896" rx="140" fill="none" stroke="#6f2732" stroke-width="10"/>
+<g fill="none" stroke="#8a3a44" stroke-width="14">
+  <circle cx="512" cy="470" r="250"/>
+  <circle cx="512" cy="470" r="204" stroke-dasharray="14 16"/>
+</g>
+<text x="512" y="560" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="330" font-weight="bold" fill="#f3e8d3">7</text>
+<text x="512" y="880" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="96" fill="#b8444f" letter-spacing="18">第七码</text>
+</svg>

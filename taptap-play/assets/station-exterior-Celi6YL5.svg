@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#202b3f"/><stop offset=".65" stop-color="#0c111c"/><stop offset="1" stop-color="#070a10"/></linearGradient>
+    <linearGradient id="wall" x1="210" y1="280" x2="1000" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#283443"/><stop offset="1" stop-color="#0c1019"/></linearGradient>
+    <linearGradient id="road" x1="630" y1="525" x2="630" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#323a49"/><stop offset="1" stop-color="#0b0f17"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f35265" stop-opacity=".55"/><stop offset="1" stop-color="#df3149" stop-opacity="0"/></radialGradient>
+    <pattern id="rain" width="67" height="81" patternUnits="userSpaceOnUse" patternTransform="rotate(13)"><path d="M12 0v22M48 43v12" stroke="#b9c5e2" stroke-opacity=".12"/></pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#788baa" stroke-opacity=".05"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v760H0z"/>
+  <ellipse cx="849" cy="166" rx="240" ry="105" fill="#7987a1" opacity=".035"/>
+  <circle cx="852" cy="146" r="33" fill="#bac7dc" opacity=".22"/>
+  <path d="M0 306 105 240l114 50 120-105 133 119 127-58 111 72 142-93 111 58 115-43 122 78v354H0Z" fill="#111925"/>
+  <path d="M0 397 135 323l183 58 113-42 193 43 134-31 139 68 129-65 174 58v296H0Z" fill="#0c121c"/>
+  <path d="M173 407 407 335l478 28 131 89-14 178-808-10Z" fill="#070b12"/>
+  <path d="m232 337 509-46 218 88-507 44Z" fill="#313d4e"/>
+  <path d="m232 337 220 86v181l-220-60Z" fill="#1c2634"/>
+  <path d="m452 423 507-44v202l-507 23Z" fill="url(#wall)"/>
+  <path d="m219 333 522-49 232 94-15 11-219-87-499 47Z" fill="#63718a" opacity=".55"/>
+  <path d="M456 423v181M565 414v183M678 404v188M793 394v193M905 384v199M452 469l507-43M452 548l507-31" stroke="#66748c" stroke-opacity=".23"/>
+  <path d="m482 449 62-5v44l-62 4Zm111-9 62-5v44l-62 4Zm112-10 62-5v44l-62 5Zm115-10 61-5v45l-61 5Z" fill="#111a29" stroke="#74829c" stroke-opacity=".45"/>
+  <path d="m597 443 53-4v36l-53 4Z" fill="#94aacb" opacity=".28"/>
+  <path d="m710 434 52-4v35l-52 4Z" fill="#92a9c9" opacity=".16"/>
+  <path d="m482 515 62-3v43l-62 4Zm223-15 62-4v44l-62 4Zm115-7 61-4v44l-61 3Z" fill="#080e18" stroke="#74829c" stroke-opacity=".3"/>
+  <path d="m589 511 70-5v88l-70 4Z" fill="#06090f" stroke="#68768b" stroke-opacity=".5"/>
+  <path d="m620 511 2 82M632 548v15" stroke="#78859b" stroke-opacity=".6"/>
+  <path d="m266 383 51 19v48l-51-17Zm79 30 51 20v48l-51-18Z" fill="#0a111c" stroke="#4b5a71" stroke-opacity=".4"/>
+  <path d="M782 306V180M780 195l59-31M781 205l-37-18M782 180l-7-16" stroke="#78879e" stroke-width="3"/>
+  <path d="M510 309v-51h45v46M514 266h36M514 277h36M514 289h36" stroke="#65748a" stroke-width="2" fill="#141d2b"/>
+  <circle cx="782" cy="164" r="7" fill="#ed596e"/>
+  <circle cx="782" cy="164" r="35" fill="url(#glow)"/>
+  <path d="m564 604 110-8 360 164H271Z" fill="url(#road)"/>
+  <path d="m619 613 13-1 105 148h-36Z" fill="#a9b6ca" opacity=".08"/>
+  <ellipse cx="622" cy="638" rx="87" ry="5" fill="#8c9eb9" opacity=".07"/>
+  <path d="M993 292v335M984 292h18M997 300c-60 11-92 0-114-11" stroke="#59687e" stroke-width="3"/>
+  <path d="M0 291c144 25 307 21 511-23" stroke="#4c5a70" stroke-width="2"/>
+  <path d="M98 254v442M89 287h41M91 317h38" stroke="#1e2a3b" stroke-width="7"/>
+  <path d="M31 611v88M0 646h183M55 626v82M89 623v89M123 622v92M157 619v97M193 613v108M0 676h215" stroke="#435067" stroke-width="2" opacity=".6"/>
+  <path d="M904 638v90M948 634v100M992 630v104M1036 625v113M1081 619v130M1125 616v134M1170 610v141M892 651l308-41M891 682l309-31" stroke="#435067" stroke-width="2" opacity=".55"/>
+  <path d="M110 645 155 448l44 197M84 552h94M114 499h45M1030 638l50-188 48 182M1046 547h67M1065 498h38" stroke="#0a101a" stroke-width="17"/>
+  <path fill="url(#rain)" d="M0 0h1200v760H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v760H0z"/>
+  <path d="M40 74V40h34m1052 0h34v34M40 686v34h34m1052 0h34v-34" stroke="#9ba8be" stroke-opacity=".4"/>
+  <rect x="48" y="48" width="4" height="4" fill="#e56c7a"/>
+</svg>
