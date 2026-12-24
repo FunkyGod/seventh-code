@@ -1,6 +1,7 @@
 # 第七码：异常档案室 — 设计交付
 
 在线试玩：https://seventh-code.funkygod.vip/
+TapTap Play 社区版：https://play.taptap.com/p/y8enxq-seventh-code-anomaly-archive
 
 
 版本：设计基线 v1.5 · 2026-12-09
